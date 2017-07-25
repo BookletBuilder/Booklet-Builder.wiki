@@ -1,4 +1,5 @@
 **Solution:**
+
 For the Person (entity), hide the name in the "display".
 
 **Steps:**
