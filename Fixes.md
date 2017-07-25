@@ -1,0 +1,1 @@
+How to fix things for Booklet Builder.
